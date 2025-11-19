@@ -81,4 +81,4 @@ jupyter notebook
 
 ## Notes
 - Larger dataset would improve accuracy  
-- Try XGBoost/LightGBM  
+
